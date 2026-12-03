@@ -2,6 +2,23 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.8.1] - 2026-12-03
+
+### Bug Fixes
+
+- **deps:** Update symfony/filesystem for CVE-2026-135803 (#30)
+
+### CI/CD
+
+- Auto-merge dependabot github-actions minor/patch (#25)
+- Sync dependabot-auto-merge with the approved template (#29)
+
+### Miscellaneous Tasks
+
+- **deps-dev:** Bump illuminate/http
+- **deps-dev:** Bump the composer-deps group with 2 updates
+- **deps-dev:** Bump illuminate/http
+
 ## [1.8.0] - 2026-11-04
 
 ### CI/CD
