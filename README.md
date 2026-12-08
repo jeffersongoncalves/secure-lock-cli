@@ -6,6 +6,9 @@
 
 # secure-lock-cli
 
+> [!WARNING]
+> **Abandoned.** secure-lock-cli is replaced by **[secure-lock-rust](https://github.com/jeffersongoncalves/secure-lock-rust)**: the same `secure-lock` command as one native `secure-lock.exe`, no PHP needed, with the same options, output and exit codes. Install it with `scoop bucket add secure-lock-rust https://github.com/jeffersongoncalves/secure-lock-rust` then `scoop install secure-lock-rust`, or download it from its [releases](https://github.com/jeffersongoncalves/secure-lock-rust/releases). Run `composer global remove jeffersongoncalves/secure-lock-cli` first so the two `secure-lock` commands don't clash. This repository is archived and gets no more updates.
+
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/jeffersongoncalves)
 
 `secure-lock` audits a project's dependencies and answers three questions
